@@ -165,6 +165,8 @@ Python learning and data analysis resources. Please, [contribute and get in touc
 
 - [A gallery of interesting IPython Notebooks](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks) - notebooks introducing Python and statistics, machine learning and data-driven analysis
 
+- [DS_and_ML_projects](https://github.com/hhhrrrttt222111/DS_and_ML_projects) - Data Science & Machine Learning projects and tutorials in python from beginner to advanced level.
+
 - [pytudes](https://github.com/norvig/pytudes) - Python programs, usually short, of considerable difficulty, to perfect particular skills. IPython notebooks for Colab, DeepNote, MyBinder, etc., python scripts. By [Peter Norvig](https://github.com/norvig)
 
 ## Python Misc
